@@ -35,6 +35,11 @@ Screens show a demo account with sample data against a test backend. Curated top
 
 Next.js, React, TypeScript, Tailwind CSS, Supabase. Deployed on Vercel.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The source code is private.
